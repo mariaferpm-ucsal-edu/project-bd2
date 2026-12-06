@@ -1,4 +1,3 @@
-
 -- ============================================================
 -- ETL - REDE DE FARMACIAS
 -- 04 - CARGA DOS DATA WAREHOUSES
@@ -50,6 +49,15 @@ SELECT DISTINCT
         WHEN 7 THEN 'Domingo'
     END
 FROM staging.stg_fato_venda
+ON CONFLICT (data) DO NOTHING;
+
+INSERT INTO dw_floco.dim_tempo (
+    sk_tempo, data, dia, mes, nome_mes,
+    trimestre, semestre, ano, dia_semana
+)
+SELECT sk_tempo, data, dia, mes, nome_mes,
+    trimestre, semestre, ano, dia_semana
+FROM dw.dim_tempo
 ON CONFLICT (data) DO NOTHING;
 
 -- ============================================================

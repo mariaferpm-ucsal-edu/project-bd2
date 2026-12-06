@@ -1,0 +1,5 @@
+﻿antecedente_codigos,antecedente_produtos,consequente_codigos,consequente_produtos,suporte,confianca,lift,compras_com_a_combinacao
+"[""4""]",Creme dental Exemplo [codigo 4],"[""3""]",Escova dental Exemplo [codigo 3],0.1,1.0,5.0,6
+"[""6""]",Lencos umedecidos Exemplo [codigo 6],"[""5""]",Fralda Exemplo [codigo 5],0.1,1.0,5.0,6
+"[""2""]",Condicionador Exemplo [codigo 2],"[""1""]",Shampoo Exemplo [codigo 1],0.2,1.0,3.3333333333333335,12
+"[""1""]",Shampoo Exemplo [codigo 1],"[""2""]",Condicionador Exemplo [codigo 2],0.2,0.6666666666666666,3.333333333333333,12
