@@ -1,0 +1,91 @@
+﻿codigo_venda,codigo_produto,produto
+1,1,Shampoo Exemplo
+1,2,Condicionador Exemplo
+10,1,Shampoo Exemplo
+10,2,Condicionador Exemplo
+11,1,Shampoo Exemplo
+11,2,Condicionador Exemplo
+12,1,Shampoo Exemplo
+13,3,Escova dental Exemplo
+13,4,Creme dental Exemplo
+14,3,Escova dental Exemplo
+15,5,Fralda Exemplo
+15,6,Lencos umedecidos Exemplo
+16,5,Fralda Exemplo
+17,10,Produto demonstrativo 010
+18,11,Produto demonstrativo 011
+18,16,Produto demonstrativo 016
+19,12,Produto demonstrativo 012
+2,1,Shampoo Exemplo
+20,1,Shampoo Exemplo
+20,2,Condicionador Exemplo
+21,1,Shampoo Exemplo
+21,2,Condicionador Exemplo
+22,1,Shampoo Exemplo
+23,3,Escova dental Exemplo
+23,4,Creme dental Exemplo
+24,3,Escova dental Exemplo
+25,5,Fralda Exemplo
+25,6,Lencos umedecidos Exemplo
+26,5,Fralda Exemplo
+27,13,Produto demonstrativo 013
+28,14,Produto demonstrativo 014
+28,19,Produto demonstrativo 019
+29,15,Produto demonstrativo 015
+3,3,Escova dental Exemplo
+3,4,Creme dental Exemplo
+30,1,Shampoo Exemplo
+30,2,Condicionador Exemplo
+31,1,Shampoo Exemplo
+31,2,Condicionador Exemplo
+32,1,Shampoo Exemplo
+33,3,Escova dental Exemplo
+33,4,Creme dental Exemplo
+34,3,Escova dental Exemplo
+35,5,Fralda Exemplo
+35,6,Lencos umedecidos Exemplo
+36,5,Fralda Exemplo
+37,16,Produto demonstrativo 016
+38,17,Produto demonstrativo 017
+38,8,Produto demonstrativo 008
+39,18,Produto demonstrativo 018
+4,3,Escova dental Exemplo
+40,1,Shampoo Exemplo
+40,2,Condicionador Exemplo
+41,1,Shampoo Exemplo
+41,2,Condicionador Exemplo
+42,1,Shampoo Exemplo
+43,3,Escova dental Exemplo
+43,4,Creme dental Exemplo
+44,3,Escova dental Exemplo
+45,5,Fralda Exemplo
+45,6,Lencos umedecidos Exemplo
+46,5,Fralda Exemplo
+47,19,Produto demonstrativo 019
+48,11,Produto demonstrativo 011
+48,20,Produto demonstrativo 020
+49,7,Produto demonstrativo 007
+5,5,Fralda Exemplo
+5,6,Lencos umedecidos Exemplo
+50,1,Shampoo Exemplo
+50,2,Condicionador Exemplo
+51,1,Shampoo Exemplo
+51,2,Condicionador Exemplo
+52,1,Shampoo Exemplo
+53,3,Escova dental Exemplo
+53,4,Creme dental Exemplo
+54,3,Escova dental Exemplo
+55,5,Fralda Exemplo
+55,6,Lencos umedecidos Exemplo
+56,5,Fralda Exemplo
+57,8,Produto demonstrativo 008
+58,14,Produto demonstrativo 014
+58,9,Produto demonstrativo 009
+59,10,Produto demonstrativo 010
+6,5,Fralda Exemplo
+60,1,Shampoo Exemplo
+60,2,Condicionador Exemplo
+7,7,Produto demonstrativo 007
+8,13,Produto demonstrativo 013
+8,8,Produto demonstrativo 008
+9,9,Produto demonstrativo 009

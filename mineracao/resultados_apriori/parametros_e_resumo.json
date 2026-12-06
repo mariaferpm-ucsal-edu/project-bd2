@@ -1,0 +1,21 @@
+{
+  "executado_em_utc": "2026-12-05T23:57:02.848530+00:00",
+  "algoritmo": "Apriori e regras de associacao",
+  "suporte_minimo": 0.02,
+  "confianca_minima": 0.6,
+  "lift_estritamente_maior_que": 1.0,
+  "tamanho_maximo_dos_conjuntos": 2,
+  "compras": 60,
+  "produtos": 20,
+  "compras_unitarias_incluidas": 30,
+  "compras_com_mais_de_um_produto": 30,
+  "conjuntos_frequentes": 18,
+  "regras_selecionadas": 4,
+  "sha256_arquivo_entrada": "4505261660575965a9ee9b05a520699181f961a95fe56eac748aa2dd3a1c05fa",
+  "versoes": {
+    "pandas": "3.1.1",
+    "mlxtend": "0.25.0",
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1"
+  }
+}
