@@ -1,0 +1,19 @@
+﻿codigos_produtos,produtos,suporte,compras_com_a_combinacao
+"[""1""]",Shampoo Exemplo [codigo 1],0.3,18
+"[""10""]",Produto demonstrativo 010 [codigo 10],0.03333333333333333,2
+"[""11""]",Produto demonstrativo 011 [codigo 11],0.03333333333333333,2
+"[""13""]",Produto demonstrativo 013 [codigo 13],0.03333333333333333,2
+"[""14""]",Produto demonstrativo 014 [codigo 14],0.03333333333333333,2
+"[""16""]",Produto demonstrativo 016 [codigo 16],0.03333333333333333,2
+"[""19""]",Produto demonstrativo 019 [codigo 19],0.03333333333333333,2
+"[""2""]",Condicionador Exemplo [codigo 2],0.2,12
+"[""3""]",Escova dental Exemplo [codigo 3],0.2,12
+"[""4""]",Creme dental Exemplo [codigo 4],0.1,6
+"[""5""]",Fralda Exemplo [codigo 5],0.2,12
+"[""6""]",Lencos umedecidos Exemplo [codigo 6],0.1,6
+"[""7""]",Produto demonstrativo 007 [codigo 7],0.03333333333333333,2
+"[""8""]",Produto demonstrativo 008 [codigo 8],0.05,3
+"[""9""]",Produto demonstrativo 009 [codigo 9],0.03333333333333333,2
+"[""1"", ""2""]",Shampoo Exemplo [codigo 1]; Condicionador Exemplo [codigo 2],0.2,12
+"[""3"", ""4""]",Escova dental Exemplo [codigo 3]; Creme dental Exemplo [codigo 4],0.1,6
+"[""5"", ""6""]",Fralda Exemplo [codigo 5]; Lencos umedecidos Exemplo [codigo 6],0.1,6
